@@ -1,0 +1,224 @@
+@media(max-width:1150px){
+ :root{--mast:69px}
+ .wrap{width:88%}
+ #mast{padding-inline:3%}
+ #navigation{gap:1.6vw;font-size:.96rem}
+ #listen{padding-inline:.94rem}
+ .brand{font-size:1.18rem}
+ .cover{width:40%;left:6%}
+ .album-layout{grid-template-columns: minmax(315px,.8fr) 1.3fr;gap:4%}
+ .board{gap:5px}
+ .turned{gap:0}
+ .tile{aspect-ratio:1}
+ .tile b{letter-spacing:0}
+ .tile em{font-size:.8rem}
+ .station{font-size:1rem;gap:.7em}
+ .cinema{gap:3.5%}
+ .tour-head{gap:3%}
+ .tour-head .byline{display:block;margin-top:.18em}
+ .poetry-layout{grid-template-columns:28% 48%;gap:4%}
+ .about-layout{gap:6%}
+ .poem-leaf p{font-size:1.11rem}
+}
+@media(min-width:991px) and (max-height:830px){
+ #tour{padding-top:clamp(22px,3.75vh,32px)}
+ .tour-head{margin-bottom:1rem}
+ .tour-head .section-label{margin-bottom:0}
+}
+@media(max-width:990px){
+ #mast{padding:0 4%;height:var(--mast)}
+ .menu{display:grid;justify-content:center;align-content:center;gap:6px;width:40px;height:44px}
+ .menu i{width:24px;height:1.5px;border-radius:4px;background:#f9e8b9;transition:transform .25s,opacity .25s}
+ .menu-open .menu i:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
+ .menu-open .menu i:nth-child(2){opacity:0}
+ .menu-open .menu i:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+ #navigation{position:absolute;top:100%;left:0;right:0;background:#071e36fc;box-shadow:0 10px 30px #01182260;padding:.5rem 7% 1.6rem;display:none;max-height:calc(100svh - var(--mast));overflow-y:auto}
+ .menu-open #navigation{display:grid;gap:0;font-size:1.05rem}
+ #navigation a{line-height:3.1;border-top:1px solid #ffe5b222}
+ #navigation a::after{display:none}
+ .project-line{font-size:.86rem;letter-spacing:.13em;gap:.5em}
+ .project-line b{width:2em}
+ .project-line span{gap:.55em}
+ .cover{left:4%;width:44%}
+ .question{letter-spacing:.09em}
+ .btn{min-width:0}
+ .hero-actions .btn{width:138px;font-size:1rem}
+ .hero-actions{gap:.75rem}
+ .split{gap:4%;grid-template-columns:.9fr 1fr}
+ .intro>p:not(.section-label),.book-cover>p:not([class]),.about-layout>div>p:not(.section-label){font-size:1rem}
+ .tour-head>p{display:none}
+ .tour-head{margin-bottom:1.8em}
+ .cinema{grid-template-columns:1fr;gap:1.5rem}
+ #stations{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:auto;column-gap:1em}
+ .station{min-height:52px}
+ .station:last-child:nth-child(odd){grid-column:1/-1}
+ #current-title{font-size:1.5rem}
+ #words{columns:auto}
+ .album-layout{grid-template-columns:1fr;gap:2.5em}
+ .book-cover{max-width:640px}
+ #book-heading{font-size:clamp(1.45rem,7.15vw,2.28rem)}
+ .board{width:100%;gap:8px}
+ .board.turned{gap:0}
+ .tile{aspect-ratio:1.18}
+ .tile b{font-size:1.02rem;letter-spacing:.05em}
+ .turned .tile{aspect-ratio:1.5}
+ .map-panel{display:flex;flex-direction:column;min-height:0}
+ .map-sheet{margin:0;width:100%}
+ .map-side{padding:1.5em 6%;width:100%}
+ .map-side>h2{font-size:1.45rem}
+ #locations{margin-top:.8em}
+ #map-dialog{width:min(700px,94vw)}
+ #map-dialog .close-note{position:sticky;margin:0 0 -42px auto}
+ .poetry-layout{grid-template-columns:34% 60%;gap:3%;min-height:638px}
+ .poem-scene{background-position:42% 50%}
+ .poem-leaf{min-height:470px;border:0;padding-left:.8em}
+ .about-layout{grid-template-columns:1fr;gap:2em}
+ .itinerary img{width:min(420px,85%);margin:0 auto 1.8em}
+}
+@media(min-aspect-ratio:10/11) and (max-aspect-ratio:13/10){
+ .hero{max-height:none;min-height:620px;height:min(100svh,87vw)}
+ .painting img{object-fit:cover;object-position:70% 50%}
+ .hero::after{background:linear-gradient(90deg,#031a33ed,#031a33bf 38%,transparent 69%),linear-gradient(#03173157,transparent 18%,transparent 82%,#04182560)}
+ .cover{left:4.5%;width:45%}
+}
+@media(max-aspect-ratio:10/11), (max-width:640px) and (orientation:portrait){
+ .hero{min-height:max(645px,130vw);max-height:240vw;height:100svh}
+ .painting{top:0;mask-image:none}
+ .painting img{object-fit:fill}
+ .cover{width:min(80%,46vh);left:50%;top:30%;transform:translate(-50%,-50%)}
+ #title{margin:1.1vh 0 .5vh}
+ .project-line{font-size:clamp(.85rem,2.15vw,1.15rem);gap:.8em}
+ .project-line span{gap:.8em}
+ .project-line b{width:3.3em}
+ .subhead{font-size:clamp(1.18rem,3.5vw,1.8rem)}
+ .question{margin-top:1.6vh;font-size:clamp(1rem,2.6vw,1.4rem);letter-spacing:.1em;line-height:1.8}
+ .hero-actions{margin-top:2.55vh;gap:1.1em}
+ .hero-actions .btn{width:clamp(132px,26vw,176px);min-height:clamp(46px,8vw,54px);font-size:clamp(1rem,2.5vw,1.2rem)}
+ .scroll-cue{font-size:.82rem;gap:3px}
+ .scroll-cue span{height:26px}
+}
+@media(max-width:750px){
+ .split{grid-template-columns:1fr;gap:1.2em}
+ .specimen{width:min(112%,520px);margin:0;justify-self:center}
+ .poem-scene{background-size:auto 100%;background-position:15% center}
+ .poetry-layout{grid-template-columns:1fr;gap:1.6em;min-height:810px;align-content:start;padding-block:65px}
+ #poems{flex-direction:row;flex-wrap:wrap;column-gap:1.35em;margin-top:1.35em;border-block:1px solid #c0af8642}
+ #poems button{font-size:1rem;letter-spacing:.04em;line-height:2.9;gap:.5em}
+ #poems button::before{display:none}
+ #poems [aria-pressed=true]{box-shadow:0 1px #deb454}
+ .poem-nav h2{font-size:1.8rem}
+ .poem-leaf{padding-left:0;min-height:0}
+ .poem-leaf h3{font-size:1.3rem;margin-bottom:.9rem}
+ .poem-leaf p{font-size:1.06rem}
+ .film-title{flex-wrap:wrap;row-gap:.75em}
+ .text-tabs{gap:1.35rem}
+ .text-tabs button{font-size:1rem;letter-spacing:.04em}
+ #cues{grid-template-columns:1fr}
+ footer{flex-wrap:wrap;gap:.8em;min-height:0}
+ footer span{order:3;width:100%;font-size:.87rem}
+}
+@media(max-width:640px){
+ #film.vertical{aspect-ratio:auto;height:min(64dvh,144vw)}
+ :root{--mast:65px}
+ .wrap{width:89%}
+ #mast{padding:0 4%}
+ .header-actions{gap:.48em}
+ .brand{font-size:1.08rem;gap:.37em;letter-spacing:.1em}
+ .brand img{width:2em}
+ #listen{font-size:.8rem;gap:.5em;letter-spacing:.055em;min-height:35px;padding:0 .78em}
+ .wave{gap:1.8px}
+ .wave i:first-child,.wave i:last-child{display:none}
+ .menu{width:35px}
+ .menu i{width:22px}
+ .project-line{font-size:clamp(.81rem,3.55vw,.95rem);gap:.68em;letter-spacing:.12em}
+ .project-line span{gap:.68em}
+ .project-line b{width:7vw}
+ .cover{width:min(81%,42svh);top:30.7%}
+ .subhead{font-size:clamp(1.02rem,4.85vw,1.42rem);letter-spacing:.145em}
+ .question{font-size:clamp(.975rem,3.9vw,1.13rem);line-height:1.85;margin-top:1.8svh}
+ .hero-actions{margin-top:2.5svh;gap:3.8vw}
+ .hero-actions .btn{width:clamp(126px,35.5vw,160px);min-height:46px;padding:.5em .8em;font-size:1rem;gap:.5em;letter-spacing:.09em}
+ .hero::after{background:linear-gradient(180deg,#03192f66,transparent 12%,transparent 84%,#01152c88)}
+ .section-space{padding-block:62px}
+ .section-label{font-size:.94rem;margin-bottom:.5rem}
+ h2{font-size:clamp(1.66rem,7vw,2.1rem)}
+ .tour-head{align-items:flex-end;gap:6px;flex-wrap:wrap;row-gap:1em;margin-bottom:1.5rem}
+ .tour-head .btn{padding:.55em .78em;font-size:.91rem;letter-spacing:.045em;min-height:40px;gap:.36em;white-space:nowrap}
+ .tour-head h2{font-size:clamp(1.5rem,6.7vw,2rem);letter-spacing:.05em}
+ .byline{font-size:1rem}
+ #current-title{font-size:1.23rem;letter-spacing:.04em}
+ #current-title span{margin-right:.38em}
+ .versions{padding:2px}
+ .versions button{font-size:.875rem;padding:.25em .6em;min-height:32px}
+ #stations{column-gap:.45rem;row-gap:0}
+ .station{gap:.46em;font-size:.93rem;padding:7px .32em;letter-spacing:.02em;line-height:1.5;min-height:50px;overflow-wrap:anywhere}
+ .station time{display:none}
+ .station span{font-size:.92em;flex-shrink:0}
+ #script-book{margin-top:1.7em}
+ #words{letter-spacing:.05em;line-height:1.95}
+ #ask{font-size:1.12rem}
+ #get-script{font-size:.9rem;gap:.2em}
+ .text-tabs{gap:1.1em}
+ .text-tabs button{font-size:.96rem}
+ .book-cover .count{margin-top:1.25em}
+ .board{gap:5px}
+ .tile{aspect-ratio:.78}
+ .tile b{font-size:.87rem;letter-spacing:0}
+ .tile img{width:90%;height:61%}
+ .tile em{font-size:.74rem}
+ .turned .tile:not(.seen) b{font-size:.8rem;letter-spacing:0;padding:0 .2em}
+ .map-sheet button{width:31px;height:28px}
+ .map-sheet button::after{width:10px;height:10px;box-shadow:0 0 0 2px #fff9dc,0 0 0 4px #b15826ad}
+ .map-sheet button[aria-pressed=true]::after{box-shadow:0 0 0 2px #af3b15,0 0 0 5px #cf632d80}
+ .note-actions .btn{padding-inline:1em;font-size:.94rem}
+ #note-inner h2{font-size:1.5rem}
+ #note-inner .quote{font-size:1.1rem}
+ #field-note{padding-block:1.6rem}
+ .poetry-layout{min-height:834px;padding:60px 0 230px}
+ .poem-scene{background-position:right bottom;background-size:100% auto;background-color:#04192e;background-image:linear-gradient(to bottom,#04192e,transparent 35%),url(assets/art/pond.webp);background-size:100% 67vw,100% auto}
+ .poem-leaf p{font-size:1.03rem}
+ .poem-scene .wrap{width:86%}
+ .poem-nav p:nth-of-type(2){font-size:.91rem}
+ .about-layout{gap:1.5em}
+ .itinerary summary{font-size:1.05rem}
+}
+@media(max-height:720px) and (orientation:portrait){
+ .cover{top:32%;width:min(77%,39svh)}
+ #title{margin:.65vh 0 .4vh}
+ .hero-actions{margin-top:2.2svh}
+ .question{font-size:.96rem;line-height:1.74;margin-top:1.2svh}
+ .hero-actions .btn{min-height:43px}
+}
+@media(max-width:365px){
+ #listen{font-size:.8rem;padding-inline:.6em}
+ .brand{font-size:.99rem}
+ .header-actions{gap:.3em}
+ .steps{font-size:.92rem}
+ .tile b{font-size:.79rem}
+ .tour-head{flex-wrap:wrap;row-gap:1em}
+ .card-tools .btn{padding-inline:1em}
+ .text-tabs{gap:.8em}
+ .text-tabs button,#get-script{font-size:.875rem}
+ #poems{column-gap:.9em}
+ .note-actions button{font-size:.9rem}
+ .note-actions .btn{padding-inline:.75em}
+}
+@media(max-height:540px) and (orientation:landscape){
+ :root{--mast:53px}
+ .hero{height:100svh;min-height:390px;max-height:none}
+ .cover{width:min(40%,63vh);top:52%;left:6%}
+ #title{margin:5px 0 1px}
+ .project-line{font-size:.8rem}
+ .subhead{font-size:1rem}
+ .question{font-size:.9rem;line-height:1.65;margin-top:7px}
+ .hero-actions{margin-top:12px}
+ .hero-actions .btn{min-height:40px;width:118px;font-size:.93rem;gap:.38em}
+ .scroll-cue{display:none}
+ .brand{font-size:1.05rem}
+ .painting img{object-fit:cover}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{animation:none!important;transition:none!important}
+ .lights i{opacity:.55}
+}
