@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#071f38">
+  <meta name="description" content="微光思辨｜夜訪臺大農場。從瑠公圳、試驗田到磯永吉小屋，走過六關生態探索、十一站影音導覽，找出與你的選擇最接近的農場角色。">
+  <title>微光思辨｜夜訪臺大農場</title>
+  <link rel="icon" href="assets/art/firefly.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css?v=7">
+  <link rel="stylesheet" href="responsive.css?v=7">
+  <link rel="stylesheet" href="quest.css?v=4">
+  <script defer src="guides.js?v=5"></script>
+  <script defer src="journal.js?v=5"></script>
+  <script defer src="farm-data.js"></script>
+  <script defer src="keepsake.js"></script>
+  <script defer src="sound.js"></script>
+  <script defer src="quest.js?v=4"></script>
+  <script defer src="app.js?v=6"></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs><filter id="ink-alpha" color-interpolation-filters="sRGB" x="0%" y="0%" width="100%" height="100%">
+      <feColorMatrix type="matrix" values="0 0 0 0 1   0 0 0 0 .957   0 0 0 0 .846   .34 .34 .34 0 -.02"/>
+    </filter></defs>
+    <symbol id="play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M10 7.9 16.5 12 10 16.1Z" stroke="none" fill="currentColor"/></symbol>
+    <symbol id="compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 .5v4M12 19.5v4M.5 12h4m15 0h4M16.8 7.2l-3.3 6.3-6.3 3.3 3.3-6.3Z"/><path fill="currentColor" d="m10.5 10.5 6.3-3.3-3.3 6.3Z"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M4 16v4h16v-4M12 3v12m-5-5 5 5 5-5"/></symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+    <symbol id="star" viewBox="0 0 24 24"><path d="M12 0C11 9 10 11 0 12c10 1 11 3 12 12 1-9 2-11 12-12C14 11 13 9 12 0Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="map-icon" viewBox="0 0 24 24"><path d="M2 5 8 3l8 3 6-2v15l-6 2-8-3-6 2ZM8 3v15m8-12v15"/></symbol>
+  </svg>
+  <a class="skip" href="#explore">跳到線上解謎</a>
+  <header id="mast">
+    <a class="brand" href="#home"><img src="assets/art/firefly.svg" width="44" height="44" alt="">夜訪臺大農場</a>
+    <nav id="navigation" aria-label="網站導覽">
+      <a href="#home" aria-current="location">首頁</a>
+      <a href="#explore">線上解謎</a>
+      <a href="#tour">影音導覽</a>
+      <a href="#album">夜訪圖鑑</a>
+      <a href="#poetry">微光詩集</a>
+      <a href="#about">關於計畫</a>
+    </nav>
+    <div class="header-actions">
+      <button id="listen" title="聆聽合成的蟲鳴、水聲與蛙聲" aria-pressed="false">
+        <span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+        <span id="listen-label">開啟夜聲</span>
+      </button>
+      <button class="menu" aria-label="開啟選單" aria-expanded="false" aria-controls="navigation"><i></i><i></i><i></i></button>
+    </div>
+  </header>
+  <main>
+    <section id="home" class="hero" aria-labelledby="title">
+      <picture class="painting">
+        <source media="(max-aspect-ratio: 10/11), (max-width: 640px) and (orientation: portrait)" srcset="assets/art/night-portrait.webp">
+        <img src="assets/art/night.webp" alt="滿月下，臺北的天際線映著臺大農場的老屋、稻穗與水圳。草間螢光閃動，鳥兒在岸邊停步。" fetchpriority="high">
+      </picture>
+      <div class="lights" aria-hidden="true"></div>
+      <div class="cover">
+        <p class="project-line"><b></b>2026 臺大農場<span>夜間生態探索</span><b></b></p>
+        <h1 id="title"><img src="assets/art/title.webp" alt="微光思辨" fetchpriority="high"></h1>
+        <p class="subhead">十五分之一的農場</p>
+        <p class="question">夜幕下的田埂、水圳與老屋，<br>哪一種存在，最像今晚的你？</p>
+        <div class="hero-actions">
+          <button class="btn primary" data-open-quest><svg aria-hidden="true"><use href="#compass"/></svg><span>開始解謎</span></button>
+          <a href="#tour" class="btn outline"><svg aria-hidden="true"><use href="#play"/></svg>觀看導覽</a>
+        </div>
+      </div>
+      <a href="#explore" class="scroll-cue">向下探索<span aria-hidden="true"></span></a>
+    </section>
+    <section id="explore" class="paper section-space">
+      <div class="wrap split">
+        <img class="specimen" loading="lazy" src="assets/art/firefly.webp" alt="稻穗旁展翅的螢火蟲水彩畫" width="1536" height="1024">
+        <div class="intro">
+          <p class="section-label">線上解謎</p>
+          <h2>如果少了一條水圳？</h2>
+          <p>稻田裡的水從哪裡來？白鼻心沿著哪一排樹穿過農場？在臺大農場，改變一處環境，常常會牽動好幾個鄰居。</p>
+          <p>從十五個農場角色中試著移除一個，再決定把唯一的保護幣投給誰。完成六關，看看你的選擇和哪個角色最接近。</p>
+          <div class="steps" aria-label="六道關卡"><span>移除</span><span>保護</span><span>介入</span><span>辨認</span><span>決定</span><span>留下</span></div>
+          <button class="btn green" data-open-quest><svg aria-hidden="true"><use href="#compass"/></svg><span>開始解謎</span></button>
+        </div>
+      </div>
+    </section>
+    <section id="tour" class="theatre section-space" aria-labelledby="tour-heading">
+      <div class="wrap">
+        <div class="tour-head">
+          <div><p class="section-label">影音導覽</p><h2 id="tour-heading">農場的故事<span class="byline">＿劉建甫老師導覽</span></h2></div>
+          <p>從舟山路的草溝，走到玉米田和人工氣候室。<br>聽一段旁白，或跟著現場的聲音走。</p>
+          <button class="btn outline open-map"><svg aria-hidden="true"><use href="#map-icon"/></svg>從地圖選站</button>
+        </div>
+        <div class="cinema">
+          <div class="player">
+            <div id="film">
+              <video controls playsinline preload="none" poster="assets/media/fireflies.jpg" aria-label="螢火蟲復育旁白版"></video>
+              <button id="start-film" aria-label="播放影片"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m8 4.5 12 7.5-12 7.5Z" fill="currentColor" stroke="none"/></svg></button>
+            </div>
+            <div class="film-title">
+              <h3 id="current-title" aria-live="polite"></h3>
+              <div class="versions" aria-label="影片版本" role="group"><button aria-pressed="true" data-version="narration">旁白版</button><button aria-pressed="false" data-version="live">現場原音</button></div>
+            </div>
+            <p id="current-intro"></p>
+          </div>
+          <div id="stations" role="group" aria-label="十一站導覽選單"></div>
+        </div>
+        <div id="script-book">
+          <div class="text-tools">
+            <div class="text-tabs" role="group" aria-label="閱讀模式">
+              <button id="read" aria-pressed="true">導覽文本</button>
+              <button id="timeline" aria-pressed="false">旁白時間軸</button>
+            </div>
+            <a id="get-script" download><svg aria-hidden="true"><use href="#download"/></svg>下載 Word</a>
+          </div>
+          <div id="words"></div>
+          <div id="cues" hidden></div>
+          <p id="ask"></p>
+        </div>
+      </div>
+    </section>
+    <section id="album" class="paper section-space" aria-labelledby="book-heading">
+      <div class="wrap album-layout">
+        <div class="book-cover">
+          <p class="section-label">夜訪圖鑑</p>
+          <h2 id="book-heading">十五分之一的農場與拼圖<span class="byline">_葉震宇美編</span></h2>
+          <p>一座老屋、一條水圳、一隻夜行的動物，都只看見農場的一部分。</p>
+          <p>翻開一張圖卡，讀讀它的故事，帶著任務去觀察。十五張卡加上你的選擇，背面就能拼出一幅臺大校園地圖。</p>
+          <p class="count" id="progress" aria-live="polite"></p>
+          <div class="card-tools">
+            <button id="show-map" class="btn green"><svg aria-hidden="true"><use href="#map-icon"/></svg><span>查看拼圖</span></button>
+            <button id="draw-card" class="btn plain">隨機抽一張</button>
+          </div>
+          <a class="download" href="assets/cards/watercolor-cards.pdf" download="十五分之一的農場_水彩地圖版.pdf"><svg aria-hidden="true"><use href="#download"/></svg>下載水彩地圖版圖卡 PDF</a>
+          <p class="small">A4 原尺寸、雙面長邊翻頁，共 8 頁。拼圖時，讓下一排蓋住上一排的編號白邊。</p>
+          <a class="download original" href="assets/cards/field-cards.pdf" download="十五分之一的農場_原版.pdf">下載原版圖卡 PDF</a>
+        </div>
+        <div class="board" id="board" role="group" aria-label="夜訪觀察卡與校園拼圖"></div>
+      </div>
+    </section>
+    <section class="poem-scene" id="poetry" aria-labelledby="poem-heading">
+      <div class="wrap poetry-layout">
+        <div class="poem-nav">
+          <p class="section-label">微光詩集</p>
+          <h2 id="poem-heading">台北・悸動</h2>
+          <p>螢火蟲系列　文／賴以平</p>
+          <div id="poems" role="group" aria-label="選讀短詩"></div>
+        </div>
+        <article class="poem-leaf" aria-live="polite">
+          <h3 id="poem-name"></h3>
+          <p id="poem-body"></p>
+        </article>
+      </div>
+    </section>
+    <section id="about" class="section-space paper">
+      <div class="wrap about-layout">
+        <div>
+          <p class="section-label">關於計畫</p>
+          <h2>夜訪臺大農場</h2>
+          <p>白天，臺大農場的試驗田裡有人記錄稻子生長的模樣。夜裡，同一條田埂旁，蛙聲從草叢傳來，蜘蛛在枝葉間等著飛蟲。</p>
+          <p>沿著舟山路走，草溝裡的水草、步道旁的燈和老屋簷下的影子，都能帶我們認識農場。即使沒有遇見螢火蟲，也能從聲音和氣味裡，找到生活在這裡的鄰居。</p>
+          <p>想一想，如果把燈光留在腳下，讓水邊再暗一些，誰的夜晚會跟著改變？</p>
+          <div class="credits">
+            <strong>微光思辨｜夜訪臺大農場</strong>
+            <p>總企劃設計：賴以平</p>
+            <p>協助執行：林書凡</p>
+            <p>影音導覽：劉建甫老師</p>
+            <p>圖卡與拼圖美編：葉震宇</p>
+          </div>
+        </div>
+        <div class="itinerary">
+          <img loading="lazy" src="assets/cards/01.png" alt="磯永吉小屋版畫" width="1774" height="887">
+          <details>
+            <summary>夜訪流程與觀察約定</summary>
+            <p>這份夜訪行程以十五人小組為例。由導覽員帶領，沿開放步道觀察水圳、試驗田與周邊的夜行動物。</p>
+            <ol>
+              <li><time>18:30</time>集合，認識低干擾夜觀</li>
+              <li><time>18:45</time>打開邀請卡，領取觀察任務</li>
+              <li><time>19:00</time>跟隨導覽人員進行夜間觀察</li>
+              <li><time>19:30</time>黑暗中的五分鐘</li>
+              <li><time>19:35</time>分享觀察，拼起農場地圖</li>
+              <li><time>19:50</time>聊聊想為農場留下什麼</li>
+              <li><time>20:00</time>活動結束</li>
+            </ol>
+            <p>保持安靜，只看、只聽、只記錄，不捕捉、不觸碰。這趟夜訪不保證看見螢火蟲。</p>
+          </details>
+          <details>
+            <summary>關於導覽與夜間聲景</summary>
+            <p>十一站影片取自 2026 年 12 月 11 日夜訪素材。跟著劉建甫老師認識磯小屋、玉米與人工氣候室，也聽聽包粽子選糯米的講究。旁白版以合成語音帶路，部分段落保留現場聲音。原音版經剪輯，兩個版本的時間與內容各有不同。</p>
+            <p>導覽文本提供現場帶領用的完整講稿，旁白時間軸可逐段播放。網站夜聲為合成的蟲鳴、水聲與蛙聲，播放影片時會自動關閉。</p>
+          </details>
+          <details>
+            <summary>我的選擇會存在哪裡？</summary>
+            <p>解謎進度、留言與翻卡紀錄只保存在這個瀏覽器，不會上傳。私密瀏覽或清除網站資料可能讓紀錄消失。完成六關後，可下載自己的水彩夜訪手記。</p>
+            <button id="clear-cards" class="download">清除翻卡進度</button>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#home"><img src="assets/art/firefly.svg" alt="" width="40" height="40">微光思辨</a><span>2026　夜訪臺大農場</span><a href="#home">回到首頁</a></footer>
+  <dialog id="quest" aria-labelledby="quest-title" class="paper"></dialog>
+  <dialog id="map-dialog" class="paper" aria-labelledby="map-title">
+    <button class="close-note" aria-label="關閉地圖"><svg aria-hidden="true"><use href="#cross"/></svg></button>
+    <div class="map-panel">
+      <div class="map-sheet">
+        <img src="assets/cards/campus.png" alt="國立臺灣大學校園手繪地圖，農業試驗場與磯永吉小屋位於舟山路南側。">
+        <button data-point="0" aria-label="舟山路" style="left:36.7%;top:67%"></button>
+        <button data-point="1" aria-label="磯永吉小屋" style="left:37%;top:78%"></button>
+        <button data-point="2" aria-label="農業試驗場" style="left:59.8%;top:78%"></button>
+      </div>
+      <div class="map-side"><h2 id="map-title">從地圖選站</h2><p>點選地標，聽聽這一帶的故事。</p>
+        <div id="locations"></div>
+        <p class="small">手繪圖為校園示意，站點依故事主題分組。</p>
+        <a class="download" href="assets/cards/campus.png" target="_blank" rel="noopener">查看地圖原圖</a>
+      </div>
+    </div>
+  </dialog>
+  <dialog class="paper" id="field-note" aria-labelledby="note-heading">
+    <button class="close-note" aria-label="關閉圖卡"><svg aria-hidden="true"><use href="#cross"/></svg></button>
+    <div id="note-inner"></div>
+    <div class="note-actions"><button id="previous">上一張</button><button id="flip" class="btn green">翻到背面</button><button id="next">下一張</button></div>
+  </dialog>
+  <div id="notice" role="status"></div>
+</body>
+</html>
